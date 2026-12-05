@@ -1,0 +1,10 @@
+{
+  "name": "ExcellentEconomy",
+  "repo": "BMS-ExcellentEconomy",
+  "live": false,
+  "artifact": null,
+  "source_root": "G:\\Github Repos\\ExcellentEconomy",
+  "upstream_remote": "https://github.com/nulli0n/ExcellentEconomy.git",
+  "source_files": [],
+  "scope": "Local Minecraft fork/build source snapshot; upstream licenses retained; no rebuild performed"
+}
